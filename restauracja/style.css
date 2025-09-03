@@ -1,0 +1,84 @@
+body
+{
+    height: 800px;
+
+    margin-left: auto;
+    margin-right: auto;
+
+}
+header,footer
+{
+    clear: both;
+    background-color: rgb(49, 49, 49);
+    color: #fff;
+}
+header
+{
+    height: 75px;
+    padding-top: 10px;
+}
+nav
+{
+      background-color:rgb(194, 54, 54);
+}
+footer
+{
+    height: 50px;
+    text-align: center;
+    padding-top: 10px;
+}
+section
+{
+    float: left;
+}
+#prawy
+{
+height: 600px;
+width: 250px;
+}
+#srodkowy
+{
+    height: 600px;
+    width: 800px;
+    background-color: rgb(235, 216, 46);
+}
+#srodkowyv2
+{
+    height: 600px;
+    width: 800px;
+    background-color: rgb(235, 216, 46);
+    text-align: center;
+}
+#srodkowyv3
+{
+    text-align: center;
+    height: 600px;
+    width: 800px;
+    background-color: rgb(235, 216, 46);
+}
+#lewy
+{
+    width: 250px;
+    height: 600px;
+}
+#prawy,#lewy
+{
+    background-color: rgb(255, 212, 160);
+
+}
+a:link
+{
+text-decoration: none;
+color: black;
+}
+#tablica_uno
+{
+padding-left: 500px;
+
+
+}
+.wybór
+{
+    padding-left: 10px;
+  
+}
